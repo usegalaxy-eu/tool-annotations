@@ -1516,6 +1516,8 @@ tool_tags:
   - "SAM/BAM"
   "toolshed.g2.bx.psu.edu/repos/bgruening/sambamba_sort/sambamba_sort":
   - "SAM/BAM"
+  "toolshed.g2.bx.psu.edu/repos/bgruening/samblaster/samblaster":
+  - Mapping
   "toolshed.g2.bx.psu.edu/repos/bgruening/scipy_sparse/scipy_sparse":
   - "Machine Learning"
   - Statistics
@@ -1749,6 +1751,8 @@ tool_tags:
   - ChemicalToolBox
   "toolshed.g2.bx.psu.edu/repos/chemteam/fastpca/fastpca":
   - ChemicalToolBox
+  "toolshed.g2.bx.psu.edu/repos/chemteam/flipbook/flipbook":
+  - ChemicalToolBox
   "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_check/gmx_check":
   - ChemicalToolBox
   "toolshed.g2.bx.psu.edu/repos/chemteam/gmx_editconf/gmx_editconf":
@@ -1852,6 +1856,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/climate/mean_per_zone/mean_per_zone":
   - "Climate Analysis"
   "toolshed.g2.bx.psu.edu/repos/climate/psy_maps/psy_maps":
+  - "Climate Analysis"
+  "toolshed.g2.bx.psu.edu/repos/climate/rameau/rameau":
   - "Climate Analysis"
   "toolshed.g2.bx.psu.edu/repos/climate/shift_longitudes/shyft_longitudes":
   - "Climate Analysis"
@@ -3407,11 +3413,15 @@ tool_tags:
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/metaquantome_viz/metaquantome_viz":
   - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/mhcquant_ionannotator/mhcquant_ionannotator":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/morpheus/morpheus":
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/mqppep_anova/mqppep_anova":
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/mqppep_preproc/mqppep_preproc":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/ms2rescore/ms2rescore":
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/msconvert/idconvert":
   - "Convert Formats"
@@ -3444,6 +3454,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_assaygeneratormetabo/AssayGeneratorMetabo":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_assaygeneratormetabosirius/AssayGeneratorMetaboSirius":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_baselinefilter/BaselineFilter":
   - Proteomics
   - openms
@@ -3477,6 +3489,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_databasefilter/DatabaseFilter":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_databasesuitability/DatabaseSuitability":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_decharger/Decharger":
   - Proteomics
   - openms
@@ -3486,6 +3500,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_demeanderize/DeMeanderize":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_diauditor/DIAuditor":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_digestor/Digestor":
   - Proteomics
   - openms
@@ -3519,6 +3535,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_featurefinderisotopewavelet/FeatureFinderIsotopeWavelet":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_featurefinderlfq/FeatureFinderLFQ":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_featurefindermetabo/FeatureFinderMetabo":
   - Proteomics
   - openms
@@ -3564,6 +3582,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_filemerger/FileMerger":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_flashdeconv/FLASHDeconv":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_fuzzydiff/FuzzyDiff":
   - Proteomics
   - openms
@@ -3615,15 +3635,21 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_inclusionexclusionlistcreator/InclusionExclusionListCreator":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_iniupdater/INIUpdater":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_inspectadapter/InspectAdapter":
   - Proteomics
   - openms
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_internalcalibration/InternalCalibration":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_ionmobilitybinning/IonMobilityBinning":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_isobaricanalyzer/IsobaricAnalyzer":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_isobaricworkflow/IsobaricWorkflow":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_jsonexporter/JSONExporter":
   - Proteomics
   - openms
@@ -3696,6 +3722,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_mrmtransitiongrouppicker/MRMTransitionGroupPicker":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_ms1labeledworkflow/MS1LabeledWorkflow":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_msfraggeradapter/MSFraggerAdapter":
   - Proteomics
   - openms
@@ -3735,9 +3763,13 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_omssaadapter/OMSSAAdapter":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openmsdatabasesinfo/OpenMSDatabasesInfo":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openmsinfo/OpenMSInfo":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_opennuxl/OpenNuXL":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openpepxl/OpenPepXL":
   - ChemicalToolBox
   - Proteomics
@@ -3763,15 +3795,23 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathdiaprescoring/OpenSwathDIAPreScoring":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathexport/OpenSwathExport":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathfeaturexmltotsv/OpenSwathFeatureXMLToTSV":
   - Proteomics
   - openms
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathfilesplitter/OpenSwathFileSplitter":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathinfer/OpenSwathInfer":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathmzmlfilecacher/OpenSwathMzMLFileCacher":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathpeakmapextractor/OpenSwathPeakMapExtractor":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathpercolatorscoring/OpenSwathPercolatorScoring":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathrewritetofeaturexml/OpenSwathRewriteToFeatureXML":
   - Proteomics
   - openms
@@ -3781,9 +3821,15 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_openswathworkflow/OpenSwathWorkflow":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_parquetconverter/ParquetConverter":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_parquetdiff/ParquetDiff":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_peakpickerhires/PeakPickerHiRes":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_peakpickerim/PeakPickerIM":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_peakpickeriterative/PeakPickerIterative":
   - Proteomics
   - openms
@@ -3808,6 +3854,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_precursormasscorrector/PrecursorMassCorrector":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_prose/ProSE":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_proteininference/ProteinInference":
   - Proteomics
   - openms
@@ -3817,6 +3865,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_proteinresolver/ProteinResolver":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_proteomicslfq/ProteomicsLFQ":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_psmfeatureextractor/PSMFeatureExtractor":
   - Proteomics
   - openms
@@ -3850,6 +3900,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_qualitycontrol/QualityControl":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_resampler/Resampler":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_rnadigestor/RNADigestor":
   - Proteomics
   - openms
@@ -3892,6 +3944,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_siriusadapter/SiriusAdapter":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_siriusexport/SiriusExport":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_speclibcreator/SpecLibCreator":
   - Proteomics
   - openms
@@ -3931,6 +3985,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_spectrastsearchadapter/SpectraSTSearchAdapter":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_staticmodification/StaticModification":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_svmtheoreticalspectrumgeneratortrainer/SvmTheoreticalSpectrumGeneratorTrainer":
   - Proteomics
   - openms
@@ -3952,6 +4008,10 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_transformationevaluation/TransformationEvaluation":
   - Proteomics
   - openms
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_transitionlistevidencefilter/TransitionListEvidenceFilter":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_unipeff/UniPEFF":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/openms_xfdr/XFDR":
   - Proteomics
   - openms
@@ -3989,6 +4049,8 @@ tool_tags:
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/percolator/pout2mzid":
   - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/pmultiqc/pmultiqc":
+  - "Graph/Display Data"
   "toolshed.g2.bx.psu.edu/repos/galaxyp/protein_mosaic_q/protein_mosaic_q":
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/proteomics_moff/proteomics_moff":
@@ -4033,6 +4095,42 @@ tool_tags:
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/pyteomics_mztab2tsv/mztab2tsv":
   - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_convert_diann/qpx_convert_diann":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_convert_maxquant/qpx_convert_maxquant":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_convert_mzidentml/qpx_convert_mzidentml":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_convert_openms_consensus/qpx_convert_openms_consensus":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_convert_quantms_msstats/qpx_convert_quantms_msstats":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_convert_sdrf/qpx_convert_sdrf":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_info/qpx_info":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_query_sql/qpx_query_sql":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_transform_gene_map/qpx_transform_gene_map":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_transform_normalize_accessions/qpx_transform_normalize_accessions":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/qpx_validate/qpx_validate":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/quantmsutils_checksamplesheet/quantmsutils_checksamplesheet":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/quantmsutils_diann2msstats/quantmsutils_diann2msstats":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/quantmsutils_dianncfg/quantmsutils_dianncfg":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/quantmsutils_mzmlstats/quantmsutils_mzmlstats":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/quantmsutils_openms2sample/quantmsutils_openms2sample":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/quantmsutils_psmconvert/quantmsutils_psmconvert":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/quantmsutils_splitlfqgroups/quantmsutils_splitlfqgroups":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/quantp/quantp":
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/quantwiz_iq/quantwiz_iq":
@@ -4047,6 +4145,20 @@ tool_tags:
   - "Text Manipulation"
   "toolshed.g2.bx.psu.edu/repos/galaxyp/regex_find_replace/regexColumn1":
   - "Text Manipulation"
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/sdrfpipelines_convert_diann/sdrfpipelines_convert_diann":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/sdrfpipelines_convert_maxquant/sdrfpipelines_convert_maxquant":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/sdrfpipelines_convert_mhcquant/sdrfpipelines_convert_mhcquant":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/sdrfpipelines_convert_msstats/sdrfpipelines_convert_msstats":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/sdrfpipelines_convert_openms/sdrfpipelines_convert_openms":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/sdrfpipelines_split_sdrf/sdrfpipelines_split_sdrf":
+  - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/sdrfpipelines_validate_sdrf/sdrfpipelines_validate_sdrf":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/sixgill/sixgill_build":
   - "Metagenomic Analysis"
   "toolshed.g2.bx.psu.edu/repos/galaxyp/sixgill/sixgill_filter":
@@ -4057,6 +4169,8 @@ tool_tags:
   - "Metagenomic Analysis"
   "toolshed.g2.bx.psu.edu/repos/galaxyp/thermo_raw_file_converter/thermo_raw_file_converter":
   - "Convert Formats"
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/thyra/thyra":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/translate_bed/translate_bed":
   - "Operate on Genomic Intervals"
   "toolshed.g2.bx.psu.edu/repos/galaxyp/unipept/unipept":
@@ -5427,6 +5541,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/iuc/dos2unix/dos2unix":
   - "Text Manipulation"
   - Humanities
+  "toolshed.g2.bx.psu.edu/repos/iuc/dotmatch_crispr_count/dotmatch_crispr_count":
+  - Annotation
   "toolshed.g2.bx.psu.edu/repos/iuc/dram_annotate/dram_annotate":
   - "Metagenomic Analysis"
   "toolshed.g2.bx.psu.edu/repos/iuc/dram_distill/dram_distill":
@@ -6634,6 +6750,8 @@ tool_tags:
   - Epigenetics
   "toolshed.g2.bx.psu.edu/repos/iuc/modify_loom/modify_loom":
   - Single-cell
+  "toolshed.g2.bx.psu.edu/repos/iuc/molsig/molsig":
+  - "Other Tools"
   "toolshed.g2.bx.psu.edu/repos/iuc/mosdepth/mosdepth":
   - "SAM/BAM"
   "toolshed.g2.bx.psu.edu/repos/iuc/mothur_align_check/mothur_align_check":
@@ -8940,9 +9058,17 @@ tool_tags:
   - "Text Manipulation"
   "toolshed.g2.bx.psu.edu/repos/naegle_lab/kstar_calculate/kstar_calculate":
   - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/nekrut/focaloop_assemblyloop/focaloop_assemblyloop":
+  - Loops
+  "toolshed.g2.bx.psu.edu/repos/nekrut/focaloop_chrom_align/focaloop_chrom_align":
+  - Loops
+  "toolshed.g2.bx.psu.edu/repos/nekrut/focaloop_chromatinloop/focaloop_chromatinloop":
+  - Loops
   "toolshed.g2.bx.psu.edu/repos/nekrut/focaloop_expressionloop/focaloop_expressionloop":
   - Loops
   "toolshed.g2.bx.psu.edu/repos/nekrut/focaloop_geneloop/focaloop_geneloop":
+  - Loops
+  "toolshed.g2.bx.psu.edu/repos/nekrut/focaloop_metaloop/focaloop_metaloop":
   - Loops
   "toolshed.g2.bx.psu.edu/repos/nekrut/focaloop_query/focaloop_query":
   - Loops
@@ -9680,6 +9806,8 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/richard-burhans/ucsc_axtsort/ucsc_axtsort":
   - "Convert Formats"
   "toolshed.g2.bx.psu.edu/repos/richard-burhans/ucsc_chainmergesort/ucsc_chainmergesort":
+  - Mapping
+  "toolshed.g2.bx.psu.edu/repos/richard-burhans/ucsc_chainstitchid/ucsc_chainstitchid":
   - Mapping
   "toolshed.g2.bx.psu.edu/repos/richard-burhans/ucsc_lavtopsl/ucsc_lavtopsl":
   - "Convert Formats"
