@@ -354,6 +354,8 @@ tool_tags:
   - "Interactive tools"
   interactive_tool_geoexplorer:
   - "Interactive tools"
+  interactive_tool_grapetree:
+  - "Interactive tools"
   interactive_tool_hdfview:
   - "Interactive tools"
   interactive_tool_higlass:
@@ -3343,6 +3345,8 @@ tool_tags:
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/encyclopedia_walnut/encyclopedia_walnut":
   - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/epicore/epicore":
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/fasta_merge_files_and_filter_unique_sequences/fasta_merge_files_and_filter_unique_sequences":
   - "FASTA/FASTQ"
   "toolshed.g2.bx.psu.edu/repos/galaxyp/fastg2protlib/fastg2protlib-peptides":
@@ -3389,6 +3393,16 @@ tool_tags:
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/maldi_quant_preprocessing/maldi_quant_preprocessing":
   - Proteomics
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/mantpy_graph/mantpy_graph":
+  - Single-cell
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/mantpy_io/mantpy_io":
+  - Single-cell
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/mantpy_plot/mantpy_plot":
+  - Single-cell
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/mantpy_pp/mantpy_pp":
+  - Single-cell
+  "toolshed.g2.bx.psu.edu/repos/galaxyp/mantpy_tl/mantpy_tl":
+  - Single-cell
   "toolshed.g2.bx.psu.edu/repos/galaxyp/map_peptides_to_bed/map_peptides_to_bed":
   - "Convert Formats"
   "toolshed.g2.bx.psu.edu/repos/galaxyp/maxquant/maxquant":
@@ -4169,6 +4183,7 @@ tool_tags:
   - "Metagenomic Analysis"
   "toolshed.g2.bx.psu.edu/repos/galaxyp/thermo_raw_file_converter/thermo_raw_file_converter":
   - "Convert Formats"
+  - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/thyra/thyra":
   - Proteomics
   "toolshed.g2.bx.psu.edu/repos/galaxyp/translate_bed/translate_bed":
@@ -4546,6 +4561,8 @@ tool_tags:
   - Imaging
   "toolshed.g2.bx.psu.edu/repos/imgteam/superdsm/ip_superdsm":
   - Imaging
+  "toolshed.g2.bx.psu.edu/repos/imgteam/torchstain_normalize/torchstain_normalize":
+  - Imaging
   "toolshed.g2.bx.psu.edu/repos/imgteam/unzip/unzip":
   - "Collection Operations"
   - "Convert Formats"
@@ -4585,6 +4602,8 @@ tool_tags:
   - Assembly
   "toolshed.g2.bx.psu.edu/repos/iuc/aldex2/aldex2":
   - "Metagenomic Analysis"
+  "toolshed.g2.bx.psu.edu/repos/iuc/alerax/alerax":
+  - Phylogenetics
   "toolshed.g2.bx.psu.edu/repos/iuc/allegro/allegro":
   - "Variant Calling"
   "toolshed.g2.bx.psu.edu/repos/iuc/alphagenome_interval_predictor/alphagenome_interval_predictor":
@@ -4713,6 +4732,8 @@ tool_tags:
   - Annotation
   "toolshed.g2.bx.psu.edu/repos/iuc/bam_to_scidx/bam_to_scidx":
   - "Convert Formats"
+  "toolshed.g2.bx.psu.edu/repos/iuc/bamboozle/bamboozle":
+  - Annotation
   "toolshed.g2.bx.psu.edu/repos/iuc/bambu/bambu":
   - "RNA Analysis"
   "toolshed.g2.bx.psu.edu/repos/iuc/bamtools_split_mapped/bamtools_split_mapped":
@@ -5538,6 +5559,8 @@ tool_tags:
   - "FASTA/FASTQ"
   "toolshed.g2.bx.psu.edu/repos/iuc/dnabot/dnabot":
   - "Other Tools"
+  "toolshed.g2.bx.psu.edu/repos/iuc/dnaweaver/dnaweaver":
+  - "Other Tools"
   "toolshed.g2.bx.psu.edu/repos/iuc/dos2unix/dos2unix":
   - "Text Manipulation"
   - Humanities
@@ -5984,8 +6007,10 @@ tool_tags:
   - "Metagenomic Analysis"
   "toolshed.g2.bx.psu.edu/repos/iuc/grobid_dataset_annotate/grobid_dataset_annotate":
   - Imaging
+  - "Text Manipulation"
   "toolshed.g2.bx.psu.edu/repos/iuc/grobid_grobid/grobid_grobid":
   - Imaging
+  - "Text Manipulation"
   "toolshed.g2.bx.psu.edu/repos/iuc/groot/groot":
   - Annotation
   "toolshed.g2.bx.psu.edu/repos/iuc/gtdb_to_taxdump/gtdb_to_taxdump":
@@ -7358,6 +7383,10 @@ tool_tags:
   - "Metagenomic Analysis"
   "toolshed.g2.bx.psu.edu/repos/iuc/pggb/pggb":
   - Annotation
+  "toolshed.g2.bx.psu.edu/repos/iuc/pgxrpi/pgx_freqplot":
+  - "Variant Calling"
+  "toolshed.g2.bx.psu.edu/repos/iuc/pgxrpi/pgx_loader":
+  - "Variant Calling"
   "toolshed.g2.bx.psu.edu/repos/iuc/pharokka/pharokka":
   - Annotation
   "toolshed.g2.bx.psu.edu/repos/iuc/phyloseq_add_rank_names/phyloseq_add_rank_names":
@@ -7540,6 +7569,8 @@ tool_tags:
   - Assembly
   "toolshed.g2.bx.psu.edu/repos/iuc/pretext_to_asm/pretext_to_asm":
   - Annotation
+  "toolshed.g2.bx.psu.edu/repos/iuc/primer3/primer3":
+  - Annotation
   "toolshed.g2.bx.psu.edu/repos/iuc/prinseq/prinseq":
   - "FASTA/FASTQ"
   - "FASTQ Quality Control"
@@ -7628,6 +7659,7 @@ tool_tags:
   - Qiime
   "toolshed.g2.bx.psu.edu/repos/iuc/qiime_extract_viz/qiime_extract_viz":
   - "QIIME 2"
+  - "Metagenomic Analysis"
   "toolshed.g2.bx.psu.edu/repos/iuc/qiime_filter_alignment/qiime_filter_alignment":
   - Qiime
   "toolshed.g2.bx.psu.edu/repos/iuc/qiime_filter_fasta/qiime_filter_fasta":
@@ -7784,6 +7816,16 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/iuc/rpbasicdesign/rpbasicdesign":
   - "Other Tools"
   "toolshed.g2.bx.psu.edu/repos/iuc/rpfba/rpfba":
+  - "Other Tools"
+  "toolshed.g2.bx.psu.edu/repos/iuc/rptools_rpextractsink/rptools_rpextractsink":
+  - "Other Tools"
+  "toolshed.g2.bx.psu.edu/repos/iuc/rptools_rpfba/rptools_rpfba":
+  - "Other Tools"
+  "toolshed.g2.bx.psu.edu/repos/iuc/rptools_rpranker/rptools_rpranker":
+  - "Other Tools"
+  "toolshed.g2.bx.psu.edu/repos/iuc/rptools_rpreport/rptools_rpreport":
+  - "Other Tools"
+  "toolshed.g2.bx.psu.edu/repos/iuc/rptools_rpviz/rptools_rpviz":
   - "Other Tools"
   "toolshed.g2.bx.psu.edu/repos/iuc/rrmscorer/rrmscorer":
   - "FASTA/FASTQ"
@@ -8697,6 +8739,8 @@ tool_tags:
   - Single-cell
   "toolshed.g2.bx.psu.edu/repos/iuc/verkko/verkko":
   - Assembly
+  "toolshed.g2.bx.psu.edu/repos/iuc/vg_autoindex/vg_autoindex":
+  - Annotation
   "toolshed.g2.bx.psu.edu/repos/iuc/vg_convert/vg_convert":
   - "Variant Calling"
   "toolshed.g2.bx.psu.edu/repos/iuc/vg_deconstruct/vg_deconstruct":
