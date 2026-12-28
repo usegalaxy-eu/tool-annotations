@@ -571,6 +571,8 @@ tool_tags:
   - Proteomics
   proteomics_search_tandem_2:
   - Proteomics
+  pvacview:
+  - "Interactive tools"
   pyiron_meta:
   - "Test Tools"
   qual_stats_boxplot:
@@ -4756,6 +4758,8 @@ tool_tags:
   - ChemicalToolBox
   "toolshed.g2.bx.psu.edu/repos/iuc/b2btools_single_sequence/b2btools_single_sequence":
   - "Extract Features"
+  "toolshed.g2.bx.psu.edu/repos/iuc/bacphlip/bacphlip":
+  - "Metagenomic Analysis"
   "toolshed.g2.bx.psu.edu/repos/iuc/bakta/bakta":
   - Annotation
   "toolshed.g2.bx.psu.edu/repos/iuc/bam2fastx/bam2fastx":
@@ -5443,6 +5447,8 @@ tool_tags:
   - Assembly
   "toolshed.g2.bx.psu.edu/repos/iuc/crispr_studio/crispr_studio":
   - "Genome editing"
+  "toolshed.g2.bx.psu.edu/repos/iuc/crispresso2/crispresso2":
+  - Annotation
   "toolshed.g2.bx.psu.edu/repos/iuc/crosscontamination_barcode_filter/crosscontamination_barcode_filter":
   - "RNA Analysis"
   - RNA-Seq
@@ -7912,6 +7918,14 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/iuc/ruvseq/ruvseq":
   - "RNA Analysis"
   - RNA-Seq
+  "toolshed.g2.bx.psu.edu/repos/iuc/sainsc_celltype/sainsc_celltype":
+  - Single-cell
+  "toolshed.g2.bx.psu.edu/repos/iuc/sainsc_io/sainsc_io":
+  - Single-cell
+  "toolshed.g2.bx.psu.edu/repos/iuc/sainsc_plot/sainsc_plot":
+  - Single-cell
+  "toolshed.g2.bx.psu.edu/repos/iuc/sainsc_preprocess/sainsc_preprocess":
+  - Single-cell
   "toolshed.g2.bx.psu.edu/repos/iuc/salsa/salsa":
   - Assembly
   "toolshed.g2.bx.psu.edu/repos/iuc/samblaster/samblaster":
@@ -8050,6 +8064,10 @@ tool_tags:
   "toolshed.g2.bx.psu.edu/repos/iuc/scpipe/scpipe":
   - "RNA Analysis"
   - RNA-Seq
+  "toolshed.g2.bx.psu.edu/repos/iuc/scvi_integrate/scvi_integrate":
+  - Single-cell
+  "toolshed.g2.bx.psu.edu/repos/iuc/scvi_spatial/scvi_spatial":
+  - Single-cell
   "toolshed.g2.bx.psu.edu/repos/iuc/seaborn/seaborn":
   - "Graph/Display Data"
   "toolshed.g2.bx.psu.edu/repos/iuc/seaborn_pairgrid/seaborn_pairgrid":
